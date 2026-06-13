@@ -42,7 +42,7 @@ metadata:
   labels:
     app: complex-webapp
 spec:
-  replicas: 1
+  replicas: 3
   selector:
     matchLabels:
       app: complex-webapp
