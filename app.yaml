@@ -51,6 +51,14 @@ spec:
       labels:
         app: complex-webapp
     spec:
+      affinity:
+        podAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchLabels:
+                  app: complex-webapp
+              topologyKey: kubernetes.io/hostname
+
       containers:
         - name: web
           image: nginxinc/nginx-unprivileged
